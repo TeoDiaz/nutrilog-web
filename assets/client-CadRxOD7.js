@@ -1,0 +1,1 @@
+import{dt as e}from"./index-EXhv53X_.js";async function t(t){let n=await fetch(`/api/ai/status`,{signal:t});if(!n.ok)throw new e(`not-configured`,`El servidor local no responde.`);return(await n.json()).providers}function n(e){let{aiProvider:t,aiConsent:n}=e}export{t as n,n as t};
